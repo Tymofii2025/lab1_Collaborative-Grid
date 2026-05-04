@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Collaborative Grid</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/socket.io/4.7.2/socket.io.js"></script>
+</head>
+<body>
+    <h1>Collaborative Grid (Real-time)</h1>
+    <div id="grid-container"></div>
+    <div id="status"></div>
+    <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
